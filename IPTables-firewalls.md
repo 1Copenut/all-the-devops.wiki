@@ -1,0 +1,4 @@
+It's all IPTables, some just use a GUI.
+
+## Resources
+* [[Linux iptables command examples for new sysadmins - nixCraft](https://www.cyberciti.biz/tips/linux-iptables-examples.html)](https://www.cyberciti.biz/tips/linux-iptables-examples.html)
