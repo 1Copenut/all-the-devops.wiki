@@ -2,5 +2,5 @@ This page will be a jumping off point for tools like SSH, nmap, Wireshark that a
 
 ## Command-line tools
 * [SSH: secure shell](https://github.com/1Copenut/all-the-devops/wiki/SSH:-Secure-Shell)
-* [IPTables firewalls](https://github.com/1Copenut/all-the-devops/wiki/IPTables-firewalls)
+* [iptables firewalls](https://github.com/1Copenut/all-the-devops/wiki/IPTables-firewalls)
 * nmap
