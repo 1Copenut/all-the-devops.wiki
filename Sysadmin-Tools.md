@@ -1,5 +1,6 @@
 This page will be a jumping off point for tools like SSH, nmap, Wireshark that are not specifically devOps.
 
-## Sections
-* [SSH: Secure shell](https://github.com/1Copenut/all-the-devops/wiki/SSH:-Secure-Shell)
+## Command-line tools
+* [SSH: secure shell](https://github.com/1Copenut/all-the-devops/wiki/SSH:-Secure-Shell)
+* [IPTables firewalls](https://github.com/1Copenut/all-the-devops/wiki/IPTables-firewalls)
 * nmap
