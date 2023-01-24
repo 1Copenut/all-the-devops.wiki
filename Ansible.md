@@ -1,4 +1,3 @@
-# All things Ansible
 I'm still not 100% sure the difference in provisioning a server and configuring one, but Ansible seems the right place to configure, install, and harden images.
 
 ## Security
